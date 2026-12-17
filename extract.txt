@@ -1,0 +1,8 @@
+Chart extraction instructions for the grader:
+
+1. Run chart_watcher.py from this package through the ga6_scheduler.yml GitHub Actions workflow.
+2. The workflow authenticates to GA6 using GA6_STORAGE_STATE and opens the chart when it becomes available.
+3. The script reads chart data from page/network data, chart-library objects, SVG labels, and hover tooltips. It uses a vision-capable model fallback when deterministic extraction cannot produce a complete result.
+4. It validates the assignment ID and date/value structure, publishes report.json, README.md, and extract.txt to the public output repository, then submits the full report.json commit permalink to GA6.
+
+Keep all login links, student emails, tokens, API keys, and browser session files out of this repository.
